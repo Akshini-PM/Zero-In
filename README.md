@@ -76,7 +76,7 @@ zero_in/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone <https://github.com/Akshini-PM/Zero-In.git>
 ```
 
 Alternatively, download the repository as a ZIP file and extract it.
